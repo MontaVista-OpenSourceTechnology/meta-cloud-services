@@ -1,7 +1,7 @@
 DESCRIPTION = "Database schema migration for SQLAlchemy"
 HOMEPAGE = "http://code.google.com/p/sqlalchemy-migrate/"
 SECTION = "devel/python"
-LICENSE = "MIT & Apache-2.0"
+LICENSE = "Apache-2.0 AND MIT"
 LIC_FILES_CHKSUM = "file://setup.py;beginline=32;endline=32;md5=d41d8cd98f00b204e9800998ecf8427e"
 
 inherit pypi

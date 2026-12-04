@@ -1,7 +1,7 @@
 DESCRIPTION = "Compresses linked and inline JavaScript or CSS into single cached files."
 HOMEPAGE = "http://django-compressor.readthedocs.org/en/latest/"
 SECTION = "devel/python"
-LICENSE = "MIT & BSD-3-Clause & BSD-2-Clause"
+LICENSE = "BSD-2-Clause AND BSD-3-Clause AND MIT"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=021598d037fd39ab02e53249e1fe4b6f"
 
 PYPI_PACKAGE = "django_compressor"

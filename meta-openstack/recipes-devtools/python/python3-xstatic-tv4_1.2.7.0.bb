@@ -1,7 +1,7 @@
 DESCRIPTION = "Tiny Validator packaged for setuptools3 (easy_install) / pip."
 HOMEPAGE = "https://pypi.python.org/pypi/XStatic-tv4"
 SECTION = "devel/python"
-LICENSE = "PD & MIT"
+LICENSE = "MIT AND LicenseRef-PD"
 LIC_FILES_CHKSUM = "file://PKG-INFO;md5=68f6d0037519374aba3cc3d13bb66260"
 
 PYPI_PACKAGE = "XStatic-tv4"

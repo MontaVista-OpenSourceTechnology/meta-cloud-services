@@ -5,7 +5,7 @@ than keys and values that are used frequently. \
 "
 HOMEPAGE = "https://pypi.python.org/pypi/repoze.lru"
 SECTION = "devel/python"
-LICENSE = "BSD-Modification-copyright"
+LICENSE = "LicenseRef-BSD-Modification-copyright"
 LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=2c33cdbc6bc9ae6e5d64152fdb754292"
 
 SRC_URI[md5sum] = "c08cc030387e0b1fc53c5c7d964b35e2"
