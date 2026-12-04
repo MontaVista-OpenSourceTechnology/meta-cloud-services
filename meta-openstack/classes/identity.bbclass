@@ -25,7 +25,7 @@ MEMBER_ROLE = "Member"
 RUN_POSTINSTS_FILE = "${@bb.utils.contains('DISTRO_FEATURES', 'sysvinit', '/etc/rcS.d/S99run-postinsts', '', d)}"
 
 # Add service and user setup into S99run-postinst running list
-ROOTFS_POSTPROCESS_COMMAND += "update_run_postinsts ; "
+ROOTFS_POSTPROCESS_COMMAND += "update_run_postinsts"
 POST_SERVICE_SETUP_COMMAND = "/etc/keystone/service-user-setup"
 
 update_run_postinsts() {

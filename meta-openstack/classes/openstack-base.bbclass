@@ -1,6 +1,6 @@
 inherit hosts
 
-ROOTFS_POSTPROCESS_COMMAND += "openstack_configure_hosts ; "
+ROOTFS_POSTPROCESS_COMMAND += "openstack_configure_hosts"
 
 openstack_configure_hosts() {
     bbnote "openstack: identifying hosts"

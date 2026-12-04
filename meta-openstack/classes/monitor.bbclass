@@ -105,4 +105,4 @@ monitor_rootfs_postprocess() {
     cp -rf ${MONITOR_STAGING_CHECKS_DIR}/* ${MONITOR_CONFIG_CHECKS_DIR}
 }
 
-ROOTFS_POSTPROCESS_COMMAND += "monitor_rootfs_postprocess ; "
+ROOTFS_POSTPROCESS_COMMAND += "monitor_rootfs_postprocess"
