@@ -21,6 +21,12 @@ prio: default
 Layers
 ------
 
+The common layer is meta-cloud-services/meta-cloud-services. bitbake does
+not allow one layer inside another, so it sits next to the other layers
+rather than at the top of the repository. Add it to bblayers.conf as:
+
+   /path/to/meta-cloud-services/meta-cloud-services
+
 openstack layers
 ----------------
 
