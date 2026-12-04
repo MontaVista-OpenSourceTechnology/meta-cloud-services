@@ -6,6 +6,8 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda
 
 inherit packagegroup
 
+SKIP_RECIPE[packagegroup-cloud-controller] ?= "${@bb.utils.have_layer('meta-erlang', d, '', 'Depends on rabbitmq-server from meta-erlang which is not included')}"
+
 RDEPENDS:${PN} = " postgresql \
     postgresql-client \
     python-psycopg2 \
