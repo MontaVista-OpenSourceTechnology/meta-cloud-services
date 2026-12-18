@@ -29,5 +29,5 @@ DEPENDS += " \
 RDEPENDS:${PN} += " \
         "
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 

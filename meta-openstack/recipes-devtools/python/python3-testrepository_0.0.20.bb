@@ -13,5 +13,5 @@ RDEPENDS:${PN} += "${PYTHON_PN}-subunit \
                    ${PYTHON_PN}-extras \
 "
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 

@@ -12,4 +12,4 @@ inherit setuptools3 pypi
 RDEPENDS:${PN} += " \
         "
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True

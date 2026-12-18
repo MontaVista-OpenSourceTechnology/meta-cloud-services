@@ -27,5 +27,5 @@ RDEPENDS:${PN} += " \
 	python3-image \
         "
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 

@@ -27,4 +27,4 @@ RDEPENDS:${PN} += " \
         ${PYTHON_PN}-stevedore \
         "
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True

@@ -69,4 +69,4 @@ do_install:append() {
     done
 }
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True

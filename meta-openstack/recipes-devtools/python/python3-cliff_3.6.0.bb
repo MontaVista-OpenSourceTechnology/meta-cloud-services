@@ -28,4 +28,4 @@ RDEPENDS:${PN} += " \
             ${PYTHON_PN}-pyyaml \
 "
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
